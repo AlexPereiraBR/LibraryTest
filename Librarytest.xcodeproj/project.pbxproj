@@ -6,6 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D7A8317E2EAA838200647BC4 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = D7A8317D2EAA838200647BC4 /* SnapKit */; };
+		D7A831812EAA83A200647BC4 /* SkeletonView in Frameworks */ = {isa = PBXBuildFile; productRef = D7A831802EAA83A200647BC4 /* SkeletonView */; };
+		D7A831842EAA83B600647BC4 /* KAPinField in Frameworks */ = {isa = PBXBuildFile; productRef = D7A831832EAA83B600647BC4 /* KAPinField */; };
+		D7A831872EAA83CE00647BC4 /* NVActivityIndicatorView in Frameworks */ = {isa = PBXBuildFile; productRef = D7A831862EAA83CE00647BC4 /* NVActivityIndicatorView */; };
+		D7A8318A2EAA83DD00647BC4 /* ActiveLabel in Frameworks */ = {isa = PBXBuildFile; productRef = D7A831892EAA83DD00647BC4 /* ActiveLabel */; };
+		D7A8318D2EAA83ED00647BC4 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = D7A8318C2EAA83ED00647BC4 /* Alamofire */; };
+		D7A831902EAA840700647BC4 /* DGCharts in Frameworks */ = {isa = PBXBuildFile; productRef = D7A8318F2EAA840700647BC4 /* DGCharts */; };
+		D7A831932EAA842200647BC4 /* InputBarAccessoryView in Frameworks */ = {isa = PBXBuildFile; productRef = D7A831922EAA842200647BC4 /* InputBarAccessoryView */; };
+		D7A831962EAA843800647BC4 /* MessageKit in Frameworks */ = {isa = PBXBuildFile; productRef = D7A831952EAA843800647BC4 /* MessageKit */; };
+		D7A832CB2EAA848D00647BC4 /* KeychainAccess in Frameworks */ = {isa = PBXBuildFile; productRef = D7A832CA2EAA848D00647BC4 /* KeychainAccess */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		D7A82DCE2EAA730000647BC4 /* Librarytest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Librarytest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +49,16 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D7A831872EAA83CE00647BC4 /* NVActivityIndicatorView in Frameworks */,
+				D7A831932EAA842200647BC4 /* InputBarAccessoryView in Frameworks */,
+				D7A831812EAA83A200647BC4 /* SkeletonView in Frameworks */,
+				D7A831962EAA843800647BC4 /* MessageKit in Frameworks */,
+				D7A832CB2EAA848D00647BC4 /* KeychainAccess in Frameworks */,
+				D7A8318A2EAA83DD00647BC4 /* ActiveLabel in Frameworks */,
+				D7A8318D2EAA83ED00647BC4 /* Alamofire in Frameworks */,
+				D7A8317E2EAA838200647BC4 /* SnapKit in Frameworks */,
+				D7A831902EAA840700647BC4 /* DGCharts in Frameworks */,
+				D7A831842EAA83B600647BC4 /* KAPinField in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +101,16 @@
 			);
 			name = Librarytest;
 			packageProductDependencies = (
+				D7A8317D2EAA838200647BC4 /* SnapKit */,
+				D7A831802EAA83A200647BC4 /* SkeletonView */,
+				D7A831832EAA83B600647BC4 /* KAPinField */,
+				D7A831862EAA83CE00647BC4 /* NVActivityIndicatorView */,
+				D7A831892EAA83DD00647BC4 /* ActiveLabel */,
+				D7A8318C2EAA83ED00647BC4 /* Alamofire */,
+				D7A8318F2EAA840700647BC4 /* DGCharts */,
+				D7A831922EAA842200647BC4 /* InputBarAccessoryView */,
+				D7A831952EAA843800647BC4 /* MessageKit */,
+				D7A832CA2EAA848D00647BC4 /* KeychainAccess */,
 			);
 			productName = Librarytest;
 			productReference = D7A82DCE2EAA730000647BC4 /* Librarytest.app */;
@@ -107,6 +140,18 @@
 			);
 			mainGroup = D7A82DC52EAA730000647BC4;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D7A8317C2EAA838200647BC4 /* XCRemoteSwiftPackageReference "SnapKit" */,
+				D7A8317F2EAA83A200647BC4 /* XCRemoteSwiftPackageReference "SkeletonView" */,
+				D7A831822EAA83B600647BC4 /* XCRemoteSwiftPackageReference "KAPinField" */,
+				D7A831852EAA83CE00647BC4 /* XCRemoteSwiftPackageReference "NVActivityIndicatorView" */,
+				D7A831882EAA83DC00647BC4 /* XCRemoteSwiftPackageReference "ActiveLabel" */,
+				D7A8318B2EAA83ED00647BC4 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				D7A8318E2EAA840700647BC4 /* XCRemoteSwiftPackageReference "Charts" */,
+				D7A831912EAA842200647BC4 /* XCRemoteSwiftPackageReference "InputBarAccessoryView" */,
+				D7A831942EAA843800647BC4 /* XCRemoteSwiftPackageReference "MessageKit" */,
+				D7A832C92EAA848D00647BC4 /* XCRemoteSwiftPackageReference "KeychainAccess" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D7A82DCF2EAA730000647BC4 /* Products */;
 			projectDirPath = "";
@@ -339,6 +384,142 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D7A8317C2EAA838200647BC4 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+		D7A8317F2EAA83A200647BC4 /* XCRemoteSwiftPackageReference "SkeletonView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Juanpe/SkeletonView.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.31.0;
+			};
+		};
+		D7A831822EAA83B600647BC4 /* XCRemoteSwiftPackageReference "KAPinField" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/alexiscreuzot/KAPinField";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.3;
+			};
+		};
+		D7A831852EAA83CE00647BC4 /* XCRemoteSwiftPackageReference "NVActivityIndicatorView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ninjaprox/NVActivityIndicatorView.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.2.0;
+			};
+		};
+		D7A831882EAA83DC00647BC4 /* XCRemoteSwiftPackageReference "ActiveLabel" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/optonaut/ActiveLabel.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.5;
+			};
+		};
+		D7A8318B2EAA83ED00647BC4 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+		D7A8318E2EAA840700647BC4 /* XCRemoteSwiftPackageReference "Charts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/danielgindi/Charts.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.1.0;
+			};
+		};
+		D7A831912EAA842200647BC4 /* XCRemoteSwiftPackageReference "InputBarAccessoryView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/nathantannar4/InputBarAccessoryView";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.2;
+			};
+		};
+		D7A831942EAA843800647BC4 /* XCRemoteSwiftPackageReference "MessageKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MessageKit/MessageKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+		D7A832C92EAA848D00647BC4 /* XCRemoteSwiftPackageReference "KeychainAccess" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kishikawakatsumi/KeychainAccess.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D7A8317D2EAA838200647BC4 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A8317C2EAA838200647BC4 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+		D7A831802EAA83A200647BC4 /* SkeletonView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A8317F2EAA83A200647BC4 /* XCRemoteSwiftPackageReference "SkeletonView" */;
+			productName = SkeletonView;
+		};
+		D7A831832EAA83B600647BC4 /* KAPinField */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A831822EAA83B600647BC4 /* XCRemoteSwiftPackageReference "KAPinField" */;
+			productName = KAPinField;
+		};
+		D7A831862EAA83CE00647BC4 /* NVActivityIndicatorView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A831852EAA83CE00647BC4 /* XCRemoteSwiftPackageReference "NVActivityIndicatorView" */;
+			productName = NVActivityIndicatorView;
+		};
+		D7A831892EAA83DD00647BC4 /* ActiveLabel */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A831882EAA83DC00647BC4 /* XCRemoteSwiftPackageReference "ActiveLabel" */;
+			productName = ActiveLabel;
+		};
+		D7A8318C2EAA83ED00647BC4 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A8318B2EAA83ED00647BC4 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		D7A8318F2EAA840700647BC4 /* DGCharts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A8318E2EAA840700647BC4 /* XCRemoteSwiftPackageReference "Charts" */;
+			productName = DGCharts;
+		};
+		D7A831922EAA842200647BC4 /* InputBarAccessoryView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A831912EAA842200647BC4 /* XCRemoteSwiftPackageReference "InputBarAccessoryView" */;
+			productName = InputBarAccessoryView;
+		};
+		D7A831952EAA843800647BC4 /* MessageKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A831942EAA843800647BC4 /* XCRemoteSwiftPackageReference "MessageKit" */;
+			productName = MessageKit;
+		};
+		D7A832CA2EAA848D00647BC4 /* KeychainAccess */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D7A832C92EAA848D00647BC4 /* XCRemoteSwiftPackageReference "KeychainAccess" */;
+			productName = KeychainAccess;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = D7A82DC62EAA730000647BC4 /* Project object */;
 }
